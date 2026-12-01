@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aman | Thumbnail Portfolio</title>
+<meta name="description" content="YouTube thumbnail designer · 100+ thumbnails · 600 ETB · Telegram @Eatador">
+<meta property="og:title" content="Aman | Thumbnail Portfolio">
+<meta property="og:description" content="YouTube thumbnail designer · 100+ thumbnails · 600 ETB per thumbnail">
+<meta property="og:image" content="https://frankabebe28-collab.github.io/aman/fdc234f8.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&family=Noto+Sans+Ethiopic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a designer's lookbook, confident and short
+   IDEA: a YouTube home feed of his own work
+   PICTURE: the thumbnails themselves, large, in a feed grid
+   COLOUR and TYPE: near-black feed, white type, YouTube-red price tag; Geist + Noto Sans Ethiopic
+   LAYOUT: name and price, the grid, then how to order */
+:root{color-scheme:dark;--bg:#0f0f0f;--card:#1b1b1b;--ink:#f1f1f1;--mute:#aaa;--red:#ff2d2d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+header .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 8px;font-weight:700}
+p{margin:0;max-width:60ch;color:var(--mute)}
+.price{background:var(--red);color:#fff;padding:12px 20px;border-radius:10px;font-weight:700;font-size:clamp(22px,3vw,32px);white-space:nowrap;}
+.price small{display:block;font-size:13px;font-weight:500;opacity:.9}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+.grid figure{margin:0;background:var(--card);border-radius:12px;overflow:hidden}
+.grid img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.grid img.sq{object-fit:contain;background:#fff}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.how div{background:var(--card);border-radius:12px;padding:18px}
+.how b{display:block;font-size:17px;margin-bottom:4px}
+a.tg{display:inline-block;margin-top:20px;background:#2aabee;color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;min-height:44px}
+a.tg:focus-visible{outline:2px solid #fff;outline-offset:3px}
+</style></head><body>
+<header class="band"><div class="wrap">
+<div><h1>Aman: YouTube Thumbnails</h1><p>Thumbnails that make people click. 100+ made for creators, including Yonas Moh. Video editing available too.</p></div>
+<div class="price">600 ETB<small>per thumbnail</small></div>
+</div></header>
+<section class="band" style="padding-top:0"><div class="wrap"><div class="grid" id="g"></div></div></section>
+<section class="band"><div class="wrap">
+<div class="how">
+<div><b>1 · Send me</b>Your video title and a few photos of you.</div>
+<div><b>2 · 24–48 hours</b>You get 3 design options.</div>
+<div><b>3 · Revisions</b>Until you like it.</div>
+<div><b>4 · Payment</b>Telebirr or CBE.</div>
+</div>
+<a class="tg" href="https://t.me/Eatador">Telegram: @Eatador</a>
+</div></section>
+<script>{
+const w=[["fdc234f8.jpg",0],["fce48577.jpg",0],["e0a44455.jpg",0],["434216d9.jpg",0],["add91ec1.jpg",0],["78d10225.jpg",0],["725f25ad.jpg",0],["1b0d39d9.jpg",1],["100dd101.jpg",0],["61fe0980.jpg",1],["17534eb3.jpg",0],["0500cd92.jpg",1],["fff0f65c.jpg",0]];
+document.getElementById('g').innerHTML=w.map(([f,s],i)=>`<figure><img ${s?'class="sq"':''} src="${f}" alt="Thumbnail ${i+1}" loading="lazy"></figure>`).join('');
+}</script>
+</body></html>
